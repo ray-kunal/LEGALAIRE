@@ -1,26 +1,27 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body::selection{
+  background-color: #0a0a0a;
+  color: #ffffff;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark{
+  background-color: #0a0a0a;
+  color: #ffffff;
+  
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark ::selection{
+  background-color: #ffffff;
+  color: #0a0a0a;
 }
+.hoverList {
+  /* font-size: larger; */
+  border-radius: 0.75rem;     /* rounded-xl */
+  padding-left: 0.75rem;      /* px-3 */
+  padding-right: 0.50rem;     /* px-3 */
+  padding-top: 0.50rem;        /* py-2 */
+  padding-bottom: 0.5rem;     /* py-2 */
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-duration: 400ms; /* duration-400 */
+  transition-delay: 100ms;    /* delay-100 */
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  cursor:pointer;
 }
